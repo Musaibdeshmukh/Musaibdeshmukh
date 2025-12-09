@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @Musaibdeshmukh
-- 🌱 I’m currently learning DevOps Tools
+- 🌱 I’m currently learning DevOps Tools & frontend development, focusing on HTML, CSS, JavaScript, and React JS.
 - 📫 How to reach me musaibdeshmukh7222@gmail.com
 
 <!---
