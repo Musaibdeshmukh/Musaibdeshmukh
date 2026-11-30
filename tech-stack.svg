@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="112" viewBox="0 0 1120 112" role="img" aria-labelledby="title desc">
+  <title id="title">Musaib Deshmukh - DevOps Tech Stack</title>
+  <desc id="desc">Rounded dark badges with technology logos and brand-colored labels.</desc>
+  <rect width="1120" height="112" rx="12" fill="#0d1117"/>
+  <defs><style>.pill{fill:#161b22;stroke:#30363d;stroke-width:1}.label{font:600 15px -apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif}</style></defs>
+  <g transform="translate(10 18)"><rect class="pill" width="112" height="34" rx="17"/><image href="https://cdn.simpleicons.org/amazonaws/FF9900" x="13" y="8" width="18" height="18"/><text class="label" x="39" y="22" fill="#FF9900">AWS</text></g>
+  <g transform="translate(132 18)"><rect class="pill" width="122" height="34" rx="17"/><image href="https://cdn.simpleicons.org/docker/2496ED" x="13" y="8" width="18" height="18"/><text class="label" x="39" y="22" fill="#2496ED">Docker</text></g>
+  <g transform="translate(264 18)"><rect class="pill" width="144" height="34" rx="17"/><image href="https://cdn.simpleicons.org/kubernetes/326CE5" x="13" y="8" width="18" height="18"/><text class="label" x="39" y="22" fill="#6EA1FF">Kubernetes</text></g>
+  <g transform="translate(418 18)"><rect class="pill" width="132" height="34" rx="17"/><image href="https://cdn.simpleicons.org/terraform/7B42BC" x="13" y="8" width="18" height="18"/><text class="label" x="39" y="22" fill="#A879E8">Terraform</text></g>
+  <g transform="translate(560 18)"><rect class="pill" width="112" height="34" rx="17"/><image href="https://cdn.simpleicons.org/jenkins/D24939" x="13" y="8" width="18" height="18"/><text class="label" x="39" y="22" fill="#E58A7D">Jenkins</text></g>
+  <g transform="translate(682 18)"><rect class="pill" width="102" height="34" rx="17"/><image href="https://cdn.simpleicons.org/linux/FCC624" x="13" y="8" width="18" height="18"/><text class="label" x="39" y="22" fill="#F2D66D">Linux</text></g>
+  <g transform="translate(794 18)"><rect class="pill" width="112" height="34" rx="17"/><image href="https://cdn.simpleicons.org/github/FFFFFF" x="13" y="8" width="18" height="18"/><text class="label" x="39" y="22" fill="#D2A8FF">GitHub</text></g>
+  <g transform="translate(916 18)"><rect class="pill" width="112" height="34" rx="17"/><image href="https://cdn.simpleicons.org/gitlab/FC6D26" x="13" y="8" width="18" height="18"/><text class="label" x="39" y="22" fill="#FC8D5A">GitLab</text></g>
+  <g transform="translate(10 60)"><rect class="pill" width="104" height="34" rx="17"/><image href="https://cdn.simpleicons.org/ubuntu/E95420" x="13" y="8" width="18" height="18"/><text class="label" x="39" y="22" fill="#F28B62">Ubuntu</text></g>
+  <g transform="translate(124 60)"><rect class="pill" width="82" height="34" rx="17"/><image href="https://cdn.simpleicons.org/git/F05032" x="13" y="8" width="18" height="18"/><text class="label" x="39" y="22" fill="#F08070">Git</text></g>
+  <g transform="translate(216 60)"><rect class="pill" width="158" height="34" rx="17"/><image href="https://cdn.simpleicons.org/githubactions/2088FF" x="13" y="8" width="18" height="18"/><text class="label" x="39" y="22" fill="#6EAFFF">GitHub Actions</text></g>
+  <g transform="translate(384 60)"><rect class="pill" width="94" height="34" rx="17"/><image href="https://cdn.simpleicons.org/gnubash/4EAA25" x="13" y="8" width="18" height="18"/><text class="label" x="39" y="22" fill="#8DD16B">Bash</text></g>
+  <g transform="translate(488 60)"><rect class="pill" width="124" height="34" rx="17"/><image href="https://cdn.simpleicons.org/visualstudiocode/007ACC" x="13" y="8" width="18" height="18"/><text class="label" x="39" y="22" fill="#58B6F2">VS Code</text></g>
+</svg>
