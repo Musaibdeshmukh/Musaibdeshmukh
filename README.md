@@ -68,15 +68,15 @@
 📫 Connect With Me
 <p align="left">
   <a href="https://github.com/Musaibdeshmukh" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" height="40" />
+    <img src="https://cdn.simpleicons.org/github/FFFFFF" alt="GitHub" width="36" height="36" />
   </a>
-  &nbsp;
+  &nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/musaib-deshmukh-b056aa287/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="40" />
+    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" alt="LinkedIn" width="36" height="36" />
   </a>
-  &nbsp;
+  &nbsp;&nbsp;
   <a href="mailto:musaibdeshmukh7222@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" height="40" />
+    <img src="https://cdn.simpleicons.org/gmail/EA4335" alt="Gmail" width="36" height="36" />
   </a>
 </p>
 
