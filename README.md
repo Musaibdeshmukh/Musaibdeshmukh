@@ -23,9 +23,7 @@
 
 ## 🛠️ Tech Stack
 
-<p align="left">
-  <img src="./tech-stack.svg" alt="AWS, Docker, Kubernetes, Terraform, Jenkins, Linux, GitHub and GitLab" />
-</p>
+<img src="./tech-stack.svg" width="100%" alt="DevOps Tech Stack" />
 
 ---
 
