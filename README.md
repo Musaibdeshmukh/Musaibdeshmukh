@@ -75,7 +75,7 @@
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="36" height="36" />
   </a>
   &nbsp;&nbsp;
-  <a href="mailto:musaibdeshmukh7222@gmail.com">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=musaibdeshmukh7222@gmail.com" target="_blank">
     <img src="https://cdn.simpleicons.org/gmail/EA4335" alt="Gmail" width="36" height="36" />
   </a>
 </p>
