@@ -1,4 +1,4 @@
- <p align="center">
+<p align="center">
   <img src="./banner.png" width="100%" alt="Musaib Deshmukh - DevOps Engineer" />
 </p>
 
@@ -72,7 +72,7 @@
   </a>
   &nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/musaib-deshmukh-b056aa287/" target="_blank">
-    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" alt="LinkedIn" width="36" height="36" />
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="36" height="36" />
   </a>
   &nbsp;&nbsp;
   <a href="mailto:musaibdeshmukh7222@gmail.com">
