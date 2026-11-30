@@ -21,14 +21,15 @@
 
 ## 🛠️ Tech Stack
 
-![AWS](https://img.shields.io/badge/AWS-0D1117?style=flat&logo=amazonaws&logoColor=FF9900)
-![Docker](https://img.shields.io/badge/Docker-0D1117?style=flat&logo=docker&logoColor=2496ED)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-0D1117?style=flat&logo=kubernetes&logoColor=326CE5)
-![Terraform](https://img.shields.io/badge/Terraform-0D1117?style=flat&logo=terraform&logoColor=7B42BC)
-![Jenkins](https://img.shields.io/badge/Jenkins-0D1117?style=flat&logo=jenkins&logoColor=D24939)
-![Linux](https://img.shields.io/badge/Linux-0D1117?style=flat&logo=linux&logoColor=FCC624)
-![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=flat&logo=github&logoColor=FFFFFF)
-![GitLab](https://img.shields.io/badge/GitLab-0D1117?style=flat&logo=gitlab&logoColor=FC6D26)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=FF9900)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-1F6B35?style=flat&logo=jenkins&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-263238?style=flat&logo=linux&logoColor=FCC624)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat&logo=ubuntu&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat&logo=gitlab&logoColor=white)
 
 ---
 
