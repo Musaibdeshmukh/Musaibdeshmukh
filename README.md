@@ -56,11 +56,11 @@
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="./profile/stats.svg" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Musaibdeshmukh&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
 </p>
 
 <p align="center">
-  <img src="./profile/top-langs.svg" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Musaibdeshmukh&layout=compact&theme=tokyonight" alt="Top Languages" />
 </p>
 
 ---
