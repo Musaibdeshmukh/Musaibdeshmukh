@@ -56,12 +56,6 @@
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/Musaibdeshmukh?label=Followers&style=for-the-badge&logo=github&logoColor=white&color=2088FF" alt="Followers" />
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FMusaibdeshmukh&query=%24.following&label=Following&style=for-the-badge&logo=github&logoColor=white&color=7B42BC" alt="Following" />
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FMusaibdeshmukh&query=%24.public_repos&label=Public%20Repos&style=for-the-badge&logo=github&logoColor=white&color=2EA043" alt="Public Repos" />
-</p>
-
-<p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Musaibdeshmukh&layout=compact&theme=tokyonight" alt="Top Languages" />
 </p>
 
